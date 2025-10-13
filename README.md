@@ -7,7 +7,7 @@ Place this file at the root of that repo to show it on your profile.
 <!-- Header -->
 <div align="center">
 
-# 👋 Hey, I'm <YOUR NAME> (aka @Mayukhy)
+# 👋 Hey, I'm @Mayukhy
 
 Building useful things for the web • Curious mind • Lifelong learner
 
@@ -52,9 +52,10 @@ Building useful things for the web • Curious mind • Lifelong learner
 <!-- Replace blurbs with your own one‑liners -->
 - 🎨 [MyPortfolio](https://github.com/Mayukhy/MyPortfolio) — Personal portfolio and playground for UI ideas.
 - 🛒 [shopify-Hydrogen-practice](https://github.com/Mayukhy/shopify-Hydrogen-practice) — Experiments with Hydrogen storefronts.
-- 🧩 [collabboard](https://github.com/Mayukhy/collabboard) — Collaborative whiteboard / notes.
+- 📦 [shopify-checkout-extension](https://github.com/Mayukhy/shopify-checkout-extension) — Made custom checkout extension.
+- 🛒 [Cart-transform-shopify-function](https://github.com/Mayukhy/Cart-transform-shopify-function) — Made product bundle with gift wrap function.
 - 🛍️ [shopify-practice](https://github.com/Mayukhy/shopify-practice) — Shopify fundamentals, theme, and app exploration.
-- 📂 [Mayukh-Das](https://github.com/Mayukhy/Mayukh-Das) — Personal repo hub and experiments.
+
 
 <!-- If you want visual pins, you can use repo cards -->
 <!--
